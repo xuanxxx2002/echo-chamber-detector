@@ -1,0 +1,4 @@
+algorithm,communities,modularity,conductance
+Leiden,4,0.44490358126721763,0.2875
+Louvain,4,0.44490358126721763,0.2875
+Label Propagation,3,0.30948632896684847,0.2813976872800402
