@@ -2,6 +2,8 @@
 
 使用多種社群偵測演算法分析社交網路，識別具有高度內部隔離的「同溫層（Echo Chamber）」社群。
 
+![image](https://github.com/xuanxxx2002/echo-chamber-detector/blob/main/echo_chamber_result.png)
+
 ## 分析內容
 
 ### 社群偵測演算法（三種比較）
